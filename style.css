@@ -1,0 +1,82 @@
+#resim-dongu-kutusu{    
+    position: relative;
+    left: 50%;
+    transform: translate(-50%);
+    height: 30vh;
+    width: 50vw;
+    background-color: rgb(28, 31, 202);
+    border-radius: 6px;
+}
+#resim-dongu-kutusu img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: none;
+    border-radius: 6px;
+}
+#resim-dongu-kutusu button{
+    position: absolute;
+    background-color: rgba(90, 90, 90, 0.200);
+    height: 100%;
+    width: 50px;
+    font-size: 1.5rem;
+    color: rgb(34, 34, 34);
+    border: none;
+    border-radius: 10px;
+    z-index: 6;
+}
+#resim-dongu-kutusu button:hover{
+    background-color: rgba(90, 90, 90, 0.400);
+}
+#btn-sag{
+    right: 0;
+}
+#btn-sol{
+    left: 0;
+}
+
+
+#cubuk{
+    width: 50vw;
+    height: 5px;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%);
+    background-color: aquamarine;
+    border-radius: 10px;
+}
+#cubuk-ici{
+    width: 49%;
+    height: 100%;
+    background-color: black;
+    border-radius: 10px;
+}
+
+
+#resim-kutucuklari{
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 10px;
+    left: 50%;
+    transform: translate(-50%);
+    height: 20px;
+    width: 45vw;
+}
+#resim-kutucuklari img{
+    width: 20px;
+    height: 100%;
+    border: 1px rgb(0, 0, 0) solid;
+    border-radius: 20%;
+}
+
+@media (max-width: 900px){
+    #resim-dongu-kutusu,
+    #resim-kutucuklari,
+    #cubuk
+    {
+        width: min(650px, 90vw);
+    }
+}
